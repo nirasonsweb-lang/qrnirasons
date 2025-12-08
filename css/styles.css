@@ -345,11 +345,18 @@ section {
     border-radius: var(--border-radius-sm);
     background: var(--bg-color);
     transition: var(--transition);
+    cursor: pointer;
 }
 
 .feature-card:hover {
     transform: translateY(-5px);
     box-shadow: var(--shadow-md);
+}
+
+.feature-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
 }
 
 .feature-icon {
@@ -363,6 +370,23 @@ section {
     border-radius: 50%;
     color: white;
     font-size: 2rem;
+    transition: var(--transition);
+}
+
+.email-feature {
+    background: var(--email-color);
+}
+
+.whatsapp-feature {
+    background: var(--whatsapp-color);
+}
+
+.website-feature {
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+}
+
+.feature-card:hover .feature-icon {
+    transform: scale(1.1) rotate(5deg);
 }
 
 .feature-card h3 {
