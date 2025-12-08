@@ -414,6 +414,11 @@ section {
     margin-bottom: 50px;
 }
 
+.social-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    margin-bottom: 0;
+}
+
 .contact-card {
     background: var(--card-bg);
     border-radius: var(--border-radius-sm);
@@ -443,12 +448,33 @@ section {
     transition: var(--transition);
 }
 
+.contact-icon svg {
+    width: 32px;
+    height: 32px;
+}
+
 .email-icon {
     background: var(--email-color);
 }
 
 .whatsapp-icon {
     background: var(--whatsapp-color);
+}
+
+.instagram-icon {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.facebook-icon {
+    background: var(--facebook-color);
+}
+
+.twitter-icon {
+    background: var(--twitter-color);
+}
+
+.linkedin-icon {
+    background: var(--linkedin-color);
 }
 
 .contact-card:hover .contact-icon {
